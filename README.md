@@ -87,4 +87,4 @@ python -m pytest tests/ -q
 python -m streamlit run streamlit_app.py
 ```
 
-The web demo uses the bundled synthetic case and existing deterministic review, metrics and evidence-check functions. It does not call an LLM, accept uploaded customer data, or write review files to the server. It is not a live AI assessment. Public hosting and runtime verification are pending.
+The web demo uses the bundled synthetic case and existing deterministic review, metrics and evidence-check functions. It does not call an LLM, accept uploaded customer data, or write review files to the server. It is not a live AI assessment. Public demonstration: **[Launch KYC Review Assistant](https://fcc-kyc-review-assistant.streamlit.app/)**. Local regression testing: 20/20 tests passed; public access and functionality confirmed by the project owner.
