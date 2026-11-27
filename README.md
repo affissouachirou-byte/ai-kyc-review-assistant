@@ -77,3 +77,14 @@ See `docs/EVALUATION_SUMMARY.md` for methodology and qualifications.
 ## Portfolio scope
 
 Demonstrates LLM API integration, deterministic analytics, structured outputs, exception handling, synthetic model evaluation, and governance-aware application design. **It is a portfolio prototype, not a production-certified KYC system.**
+
+## Interactive offline web demonstration
+
+Run from the repository root after installing the requirements:
+
+```powershell
+python -m pytest tests/ -q
+python -m streamlit run streamlit_app.py
+```
+
+The web demo uses the bundled synthetic case and existing deterministic review, metrics and evidence-check functions. It does not call an LLM, accept uploaded customer data, or write review files to the server. It is not a live AI assessment. Public hosting and runtime verification are pending.
