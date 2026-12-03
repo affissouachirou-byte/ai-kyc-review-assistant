@@ -59,7 +59,7 @@ The CLI uses fixed paths `data/kyc_case_001.json` and `outputs/kyc_review_001.js
 
 ## Verified results
 
-- **19/19** regression tests passed in the Python 3.11 virtual environment (user-reported run).
+- **20/20 automated regression tests passed** in the project owner's Python 3.11 development environment, including the web-demonstration regression test. This is a technical regression result, not evidence of model accuracy or production readiness.
 - **10/10** synthetic evaluations completed for prompt v0.1.
 - Automated evaluation reported **90% raw-model human-review flag compliance** (EVAL-001 returned `false`). The application subsequently enforces `true` independently of the LLM.
 - Analyst-applied v0.1 qualitative score **73/100**, a small-sample rubric judgment, **not** statistical model accuracy.
@@ -78,7 +78,7 @@ See `docs/EVALUATION_SUMMARY.md` for methodology and qualifications.
 
 Demonstrates LLM API integration, deterministic analytics, structured outputs, exception handling, synthetic model evaluation, and governance-aware application design. **It is a portfolio prototype, not a production-certified KYC system.**
 
-## Interactive offline web demonstration
+## Interactive deterministic demonstration
 
 Run from the repository root after installing the requirements:
 
@@ -87,4 +87,8 @@ python -m pytest tests/ -q
 python -m streamlit run streamlit_app.py
 ```
 
-The web demo uses the bundled synthetic case and existing deterministic review, metrics and evidence-check functions. It does not call an LLM, accept uploaded customer data, or write review files to the server. It is not a live AI assessment. Public demonstration: **[Launch KYC Review Assistant](https://fcc-kyc-review-assistant.streamlit.app/)**. Local regression testing: 20/20 tests passed; public access and functionality confirmed by the project owner.
+The web demo uses the bundled synthetic case and existing deterministic review, metrics and evidence-check functions.
+
+**Public demo:** [Launch KYC Review Assistant](https://fcc-kyc-review-assistant.streamlit.app/)
+
+The public demo uses synthetic data and does not call an LLM, accept customer uploads or persist review outputs. Public access and core functionality were confirmed by the project owner. The prototype is not validated or approved for production banking use.
